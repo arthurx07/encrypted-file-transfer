@@ -1,4 +1,4 @@
 # python3 -m pip install -r requirements.txt
 tqdm~=4.70.1
-cryptography~=50.0.2
+cryptography~=51.0.1
 tftpy~=0.8.7
